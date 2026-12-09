@@ -1,0 +1,32 @@
+name: DuoCam
+options:
+  bundleIdPrefix: app.duocam
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  DuoCam:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    info:
+      path: Support/Info.plist
+      properties:
+        CFBundleDisplayName: DuoCam
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        NSCameraUsageDescription: O DuoCam usa as câmeras frontal e traseira ao mesmo tempo para gravar vídeo.
+        NSMicrophoneUsageDescription: O DuoCam grava o áudio junto com o vídeo.
+        NSPhotoLibraryAddUsageDescription: O DuoCam salva os vídeos gravados na sua galeria.
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        UIViewControllerBasedStatusBarAppearance: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.duocam.DuoCam
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: NO
